@@ -178,7 +178,7 @@
           <div class="mh-divider"></div>
           <div class="mh-right">
             <div class="mh-invest-lbl">Investment p.a.</div>
-            <div class="mh-invest-val">38.400&nbsp;&euro;</div>
+            <div class="mh-invest-val">36.000&nbsp;&euro;</div>
           </div>
         </div>
 
@@ -197,7 +197,7 @@
         </div>
 
         <div class="note-box">
-          <div class="note-text" id="out_note">Konversion: 2,0&nbsp;% mit System (belegt in Cases) vs. 0,5&nbsp;% Portal-Durchschnitt. Investment: 26.400&nbsp;&euro;/Jahr. CoI: 4.500&nbsp;&euro;/Einheit/Monat. Alle Angaben konservative Sch&auml;tzungen.</div>
+          <div class="note-text" id="out_note">Konversion: 2,0&nbsp;% mit System (belegt in Cases) vs. 0,5&nbsp;% Portal-Durchschnitt. Investment: 36.000&nbsp;&euro;/Jahr inkl. Werbebudget. CoI: 4.500&nbsp;&euro;/Einheit/Monat. Alle Angaben konservative Sch&auml;tzungen.</div>
         </div>
 
       </div>
@@ -218,7 +218,7 @@ function update() {
   const marge    = margeRaw / 100;
   const we       = parseInt(document.getElementById('we').value);
   const anfragen = parseInt(document.getElementById('anfragen').value);
-  const retainerJahr = 38400; // 26.400€ Retainer + 12.000€ Ad-Spend
+  const retainerJahr = 36000; // 24.000€ Retainer + 12.000€ Ad-Spend (2 x 6 Monate)
   const coi_per_we = 4500;
 
   const margeEinheit = Math.round(preis * marge);
@@ -255,7 +255,7 @@ function update() {
   document.getElementById('out_coi').innerHTML = fmt(coi);
   document.getElementById('out_coi_sub').textContent = 'bei ' + we + ' offenen Einheiten';
   document.getElementById('out_note').innerHTML =
-    'Konversion: 2,0\u00a0% mit System (belegt in Cases) vs. 0,5\u00a0% Portal-\u00d8. Investment: 38.400\u00a0\u20AC/Jahr (inkl. ca. 1.000\u00a0\u20AC/Monat Invest). CoI: 4.500\u00a0\u20AC/Einheit/Monat. Marge pro Einheit: ' +
+    'Konversion: 2,0\u00a0% mit System (belegt in Cases) vs. 0,5\u00a0% Portal-\u00d8. Investment: 36.000\u00a0\u20AC/Jahr (2 \u00d7 6 Monate, inkl. 1.000\u00a0\u20AC/Monat Werbebudget). CoI: 4.500\u00a0\u20AC/Einheit/Monat. Marge pro Einheit: ' +
     Math.round(margeEinheit).toLocaleString('de-DE') + '\u00a0\u20AC. Konservative Sch\u00e4tzungen.';
 }
 
